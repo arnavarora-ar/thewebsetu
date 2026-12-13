@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thewebsetu</title>
+<meta name="claude:search" content="Website for thewebsetu, a digital studio by Arnav Arora that builds websites, 3D web experiences and browser games. A black, cinematic page with huge type, a morphing particle shape that changes for each service, a timecode scrubber at the bottom, real screenshots of past work, a game trailer, a price calculator and WhatsApp, Instagram and LinkedIn contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#F2F2F0;--mute:#9a9a96;--line:rgba(242,242,240,.14);--card:#0d0d0d;--sun:#F59E0B}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:500;line-height:1;margin:0;letter-spacing:-.04em}
+em.s{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{padding-inline:max(5vw,16px);max-width:1440px;margin:0 auto;position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.pill:hover{background:rgba(242,242,240,.08)}
+.pill.w{background:var(--ink);color:#000;border-color:var(--ink)}
+.pill.w:hover{background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:99px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#fx{position:fixed;top:0;right:0;width:62vw;height:100vh;z-index:1;pointer-events:none}
+.grain{position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+#ld{position:fixed;inset:0;z-index:60;background:#000;display:flex;align-items:center;justify-content:center;transition:opacity .6s}
+#ld.out{opacity:0;pointer-events:none}
+#ld i{width:22px;height:22px;border-radius:50%;background:var(--sun);box-shadow:0 0 60px 20px rgba(245,158,11,.25);animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(.7);opacity:.7}}
+#ld b{position:absolute;left:max(5vw,16px);bottom:0;font:500 clamp(90px,16vw,200px)/1 Inter,sans-serif;letter-spacing:-.06em;color:#2a2a2a}
+#ld small{position:absolute;right:max(5vw,16px);bottom:24px;color:#555}
+@media(max-width:860px){#fx{width:100vw;opacity:.45}}
+</style>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="ld" aria-hidden="true"><i></i><b id="ldn">0</b><small>thewebsetu</small></div>
+
+<style>
+header.top{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s}
+header.top.solid{background:rgba(0,0,0,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header.top .wrap{display:flex;align-items:center;gap:22px;height:76px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 17px Inter,sans-serif}
+.logo{aspect-ratio:1;border-radius:50%;background:var(--sun);color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;container-type:inline-size;flex:none;overflow:hidden;width:52px}
+.logo span{font:700 24cqw/0.86 'Space Grotesk',sans-serif;letter-spacing:-1.4cqw;white-space:nowrap}
+.logo i{display:block;width:100%;height:3.4cqw;background:#111;margin:4.5cqw 0 5cqw}
+header.top nav{margin-left:auto;display:flex;gap:26px;font-size:15px;font-weight:500}
+header.top nav a{text-decoration:none;opacity:.9}
+header.top nav a:hover{opacity:1;color:var(--sun)}
+.ic{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;text-decoration:none}
+.ic svg{width:18px;height:18px}
+@media(max-width:900px){header.top nav{display:none}.mark{margin-right:auto}}
+@media(max-width:480px){.hide-s{display:none}}
+</style>
+<header class="top" id="hdr">
+<div class="wrap">
+<a class="mark" href="#top"><span class="logo" aria-hidden="true"><span>WEB</span><i></i><span>SETU</span></span>thewebsetu</a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#games">Games</a><a href="#pricing">Pricing</a><a href="#about">About</a></nav>
+<a class="ic hide-s" href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener" aria-label="Arnav Arora on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.84 0-2.12 1.43-2.12 2.9V21h-4V9Z"/></svg></a>
+<a class="pill w" href="https://wa.me/918109473168?text=Hi%20thewebsetu!%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Start a project</a>
+</div>
+</header>
+
+<style>
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:92px;padding-bottom:72px}
+.hero .wrap{width:100%}
+.hero .lead{max-width:30ch;font-size:clamp(17px,1.6vw,21px);color:#c9c9c5;margin:0 0 28px}
+.hero h1{font-size:clamp(58px,min(11vw,19vh),170px);letter-spacing:-.065em;line-height:.9;background:linear-gradient(180deg,#fff 30%,#8d8d8a);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.hero h1 em.s{display:block;letter-spacing:-.03em;padding-right:.1em}
+.dot{display:inline-block;width:.14em;height:.14em;border-radius:50%;background:var(--sun);margin-left:.04em}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:44px;font-size:14px;color:var(--mute)}
+.status b{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sun);margin-right:10px;animation:pulse 2s infinite}
+.status span:last-child::after{content:'';display:inline-block;width:46px;height:1px;background:var(--mute);vertical-align:middle;margin-left:12px;animation:cue 2s ease-in-out infinite;transform-origin:left}
+@keyframes cue{50%{transform:scaleX(.3)}}
+</style>
+<section class="hero" id="top" data-shape="sphere" data-label="Intro">
+<div class="wrap">
+<p class="lead">We design and build websites, 3D web experiences and browser games for brands everywhere.</p>
+<h1>We bridge brands<em class="s">online<span class="dot"></span></em></h1>
+<div class="row"><a class="pill w" href="#work">See the work</a><a class="pill" href="#pricing">See pricing</a><a class="pill" href="#games">New: Game development</a></div>
+<div class="status"><span><b></b>Available for new projects</span><span>thewebsetu by Arnav Arora</span><span>Scroll</span></div>
+</div>
+</section>
+
+<style>
+.intro{padding:16vh 0 18vh}
+.intro p{font-size:clamp(30px,4.4vw,62px);line-height:1.08;letter-spacing:-.035em;font-weight:500;max-width:21ch;margin:0}
+.intro p span{opacity:.15;transition:opacity .25s}
+</style>
+<section class="intro" id="about-intro" data-shape="sphere-s" data-label="About">
+<div class="wrap"><p id="rv">Setu means bridge. We design your website, build it fast, add 3D when it should feel alive, and even make games. Because one studio makes all of it, everything your customers see looks and moves like the same brand.</p></div>
+</section>
+
+<style>
+.svc{min-height:100vh;display:flex;align-items:center;padding:12vh 0}
+.svc .wrap{width:100%}
+.svc .txt{max-width:440px}
+.svc h2{font-size:clamp(56px,8.4vw,120px);letter-spacing:-.06em}
+.svc p{color:#bdbdb9;font-size:18px;margin:22px 0 24px}
+.svc .go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.svc .go::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--sun)}
+.cnt{display:flex;align-items:center;gap:14px;margin-top:56px;font-size:14px;color:var(--mute)}
+.cnt b{color:var(--ink);font-weight:500}
+.cnt i{width:110px;height:1px;background:var(--line);position:relative}
+.cnt i::after{content:'';position:absolute;left:0;top:0;height:1px;background:var(--ink);width:var(--p)}
+</style>
+<div id="services">
+<section class="svc" data-shape="laptop" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>Websites</h2>
+<p>Custom websites that load fast, look premium and bring you customers. Business sites, portfolios, landing pages and redesigns.</p>
+<div class="tags"><span>Business websites</span><span>Portfolios</span><span>Landing pages</span><span>Redesigns</span><span>Mobile-first</span><span>SEO-ready</span></div>
+<a class="go" href="#work">See the websites</a>
+<div class="cnt" style="--p:25%"><span><b>1</b> of 4</span><i></i></div>
+</div></div>
+</section>
+<section class="svc" data-shape="bag" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>Product sites</h2>
+<p>Sites built to showcase products or services and turn visitors into customers, with listings, enquiries and booking flows.</p>
+<div class="tags"><span>Product listings</span><span>Service pages</span><span>Enquiry flows</span><span>Booking</span><span>WhatsApp ordering</span></div>
+<a class="go" href="#pricing">See pricing</a>
+<div class="cnt" style="--p:50%"><span><b>2</b> of 4</span><i></i></div>
+</div></div>
+</section>
+<section class="svc" data-shape="gem" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>3D experiences</h2>
+<p>Interactive 3D scenes and motion that make a brand unforgettable, added to any website. Drag, rotate, explore.</p>
+<div class="tags"><span>3D and WebGL</span><span>Scroll animation</span><span>Interactive scenes</span><span>Product in 3D</span></div>
+<a class="go" href="#work">See 3D work</a>
+<div class="cnt" style="--p:75%"><span><b>3</b> of 4</span><i></i></div>
+</div></div>
+</section>
+<section class="svc" data-shape="pad" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>Game development</h2>
+<p>Browser games people can play instantly on any device, with keyboard and gamepad. Worlds, characters and stories, built for the web.</p>
+<div class="tags"><span>Browser games</span><span>3D worlds</span><span>Keyboard and gamepad</span><span>Trailers</span></div>
+<a class="go" href="#games">See the game</a>
+<div class="cnt" style="--p:100%"><span><b>4</b> of 4</span><i></i></div>
+</div></div>
+</section>
+</div>
+
+<style>
+.work{padding:14vh 0 10vh;position:relative;z-index:2}
+.whd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.work h2,.games h2,.pricing h2,.proc h2,.cta h2{font-size:clamp(48px,7.4vw,110px);letter-spacing:-.06em}
+.nb{display:flex;gap:10px}
+.nb button{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.nb button:hover{background:rgba(242,242,240,.08)}
+.reel{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px max(5vw,16px) 20px;scrollbar-width:none;position:relative;z-index:2}
+.reel::-webkit-scrollbar{display:none}
+.reel article{flex:0 0 min(560px,84vw);scroll-snap-align:start}
+.reel .tc{font:500 13px Inter,sans-serif;color:var(--mute);margin-bottom:12px;font-variant-numeric:tabular-nums}
+.shot{border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line);transition:transform .4s}
+.reel article:hover .shot{transform:translateY(-6px)}
+.shot .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#161616;font-size:12px;color:#8a8a8a}
+.shot .bar s{width:9px;height:9px;border-radius:50%;background:#3a3a3a}
+.shot .bar em{margin-left:8px;font-style:normal;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.shot img,.shot video{display:block;width:100%;aspect-ratio:922/404;object-fit:cover;object-position:top}
+.reel h3{font-size:24px;letter-spacing:-.03em;margin-top:18px}
+.reel .meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mute);font-size:14px;margin-top:8px}
+.reel .meta a{color:var(--ink);font-weight:500}
+</style>
+<section class="work" id="work" data-shape="scatter" data-label="Work">
+<div class="wrap whd"><h2>Selected work</h2><div class="nb"><button id="wp" aria-label="Previous project">←</button><button id="wn" aria-label="Next project">→</button></div></div>
+<div class="reel" id="reel" tabindex="0" aria-label="Selected projects"></div>
+</section>
+
+<style>
+.games{padding:12vh 0;position:relative;z-index:2}
+.gm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:40px}
+.gv{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000}
+.gv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.gv button{position:absolute;right:14px;bottom:14px;min-height:44px;padding:0 16px;border-radius:99px;border:0;background:rgba(0,0,0,.6);color:#fff;font:500 14px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}
+.gm h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(40px,4.6vw,64px);letter-spacing:.06em;color:#F3C46A}
+.gm .sub{letter-spacing:.32em;font-size:13px;color:#d9c48f;margin:8px 0 22px}
+.gm p{color:#bdbdb9;margin:0 0 18px}
+.gm ul{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:10px}
+.gm li{display:flex;gap:12px;align-items:baseline}
+.gm li::before{content:'';flex:none;width:7px;height:7px;border-radius:50%;background:var(--sun);transform:translateY(-2px)}
+@media(max-width:900px){.gm{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="games" id="games" data-shape="scatter" data-label="Games">
+<div class="wrap">
+<h2>Game <em class="s">development</em></h2>
+<div class="gm">
+<div class="gv"><video id="gvid" src="assets/aarti.mp4" poster="assets/aarti-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Trailer for Rishikesh: Ganga Aarti, a 3D browser game"></video><button type="button" id="gbtn">Pause</button></div>
+<div>
+<h3>RISHIKESH</h3>
+<p class="sub">GANGA AARTI</p>
+<p>A 3D browser game set at Triveni Ghat at sunset. Walk the ghat, start the aarti, lead it yourself or watch from a boat on the Ganga.</p>
+<ul><li>Plays in the browser, no download</li><li>Keyboard and gamepad controls</li><li>Day-to-night lighting and a free camera</li><li>Cinematic trailer included</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="pill w" href="https://aartigame.online" target="_blank" rel="noopener">Play aartigame.online ↗</a><a class="pill" href="https://wa.me/918109473168?text=Hi%20thewebsetu!%20I%27d%20like%20to%20talk%20about%20a%20game." target="_blank" rel="noopener">Build my game</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.pricing{padding:14vh 0;position:relative;z-index:2}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:44px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pr button{all:unset;box-sizing:border-box;cursor:pointer;padding:30px 26px;background:#050505;display:flex;flex-direction:column;gap:14px;transition:background .2s}
+.pr button:hover{background:#0c0c0c}
+.pr button:focus-visible{outline:2px solid var(--sun);outline-offset:-2px}
+.pr button[aria-pressed=true]{background:#121212;box-shadow:inset 0 3px 0 var(--sun)}
+.pr .k{font-size:13px;color:var(--mute)}
+.pr h3{font-size:26px;letter-spacing:-.03em}
+.pr .amt{font:500 clamp(34px,3.4vw,48px)/1 Inter,sans-serif;letter-spacing:-.04em}
+.pr .amt small{font-size:14px;color:var(--mute);letter-spacing:0}
+.pr p{margin:0;color:#bdbdb9}
+.pr ul{margin:0;padding-left:18px;color:#d6d6d2;font-size:15px}
+.ad{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;margin-top:18px;padding:24px 26px;border:1px solid var(--line);border-radius:18px}
+.ad h3{font-size:24px;letter-spacing:-.03em}
+.ad p{margin:6px 0 0;color:var(--mute)}
+.tg{display:flex;align-items:center;gap:12px;cursor:pointer;font-weight:500}
+.tg input{appearance:none;width:58px;height:32px;border-radius:99px;background:#2a2a2a;position:relative;cursor:pointer;margin:0}
+.tg input::after{content:'';position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .2s}
+.tg input:checked{background:var(--sun)}
+.tg input:checked::after{left:30px}
+.tot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:18px;padding:24px 26px;border-radius:18px;background:var(--ink);color:#000}
+.tot b{font:500 clamp(34px,4vw,54px)/1 Inter,sans-serif;letter-spacing:-.04em}
+.tot .pill{background:#000;color:#fff;border-color:#000}
+@media(max-width:900px){.pr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pricing" id="pricing" data-shape="gem" data-label="Pricing">
+<div class="wrap">
+<h2>Simple <em class="s">pricing</em></h2>
+<p style="color:#bdbdb9;max-width:56ch;font-size:18px;margin:22px 0 0">One-time prices. Pick a plan, add 3D if you want it, and send your estimate straight to us.</p>
+<div class="pr" id="pr"></div>
+<div class="ad"><div><h3>3D website experience</h3><p>Interactive 3D visuals and animations, added to any plan. + ₹5,000</p></div><label class="tg"><input type="checkbox" id="a3"> Add 3D</label></div>
+<div class="tot"><div><div style="font-weight:500;margin-bottom:6px">Your estimate</div><b id="tot"></b></div><a class="pill" id="pwa" href="https://wa.me/918109473168" target="_blank" rel="noopener">Send on WhatsApp</a></div>
+</div>
+</section>
+
+<style>
+.proc{padding:14vh 0;position:relative;z-index:2}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--line)}
+.st div{padding:30px 24px 10px 0;border-right:1px solid var(--line);margin-right:24px}
+.st div:last-child{border:0;margin:0}
+.st b{display:block;font:italic 400 76px/1 'Instrument Serif',Georgia,serif;margin-bottom:40px}
+.st div:last-child b{color:var(--sun)}
+.st h3{font-size:21px;letter-spacing:-.02em}
+.st p{color:var(--mute);margin:10px 0 0}
+@media(max-width:900px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}.st div:nth-child(2){border:0;margin:0}}
+@media(max-width:520px){.st{grid-template-columns:minmax(0,1fr)}.st div{border:0;margin:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="proc" id="process" data-shape="atom" data-label="Process">
+<div class="wrap">
+<h2>From first chat<br>to <em class="s">live</em></h2>
+<div class="st">
+<div><b>1</b><h3>Tell us about your business</h3><p>Message on WhatsApp or Instagram. A few details about your goals and the pages you need are enough to start.</p></div>
+<div><b>2</b><h3>See your design</h3><p>We design your homepage and key pages and share them with you before anything is built.</p></div>
+<div><b>3</b><h3>Shape it together</h3><p>We adjust the words, photos, colours and pages until it feels exactly like your brand.</p></div>
+<div><b>4</b><h3>Go live</h3><p>We build it, connect your domain and launch. One clear price, agreed up front.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.about{padding:12vh 0;position:relative;z-index:2}
+.ab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ab .logo{width:100%;max-width:380px;margin:0 auto}
+.ab .logo small{font:500 3.6cqw 'Space Grotesk',sans-serif;letter-spacing:1.4cqw;margin-top:6cqw}
+.ab .logo i{height:2.6cqw}
+.ab h2{font-size:clamp(40px,5.4vw,76px);letter-spacing:-.05em}
+.ab p{color:#c9c9c5;font-size:18px;max-width:56ch}
+@media(max-width:900px){.ab{grid-template-columns:minmax(0,1fr)}.ab .logo{max-width:280px}}
+</style>
+<section class="about" id="about" data-shape="sphere-s" data-label="About">
+<div class="wrap ab">
+<div class="logo" role="img" aria-label="thewebsetu logo"><span>WEB</span><i></i><span>SETU</span><small>DIGITAL STUDIO</small></div>
+<div>
+<h2>thewebsetu <em class="s">by Arnav Arora</em></h2>
+<p style="margin-top:24px">I'm Arnav, a founder and product builder. I started thewebsetu to be the bridge between great businesses and the people looking for them, wherever they are in the world.</p>
+<p>I build my own products too, from fintech platforms to 3D games, so every site is designed the way a founder thinks: clear, fast and focused on results.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="pill" href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="pill" href="https://www.instagram.com/thewebsetu" target="_blank" rel="noopener">Follow on Instagram ↗</a></div>
+</div>
+</div>
+</section>
+
+<style>
+.cta{padding:16vh 0 8vh;position:relative;z-index:2}
+.cta .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.ft{border-top:1px solid var(--line);margin-top:12vh;padding:36px 0 120px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px}
+.ft h4{margin:0 0 14px;font-weight:400;color:var(--mute);font-size:14px}
+.ft a{display:block;text-decoration:none;margin-bottom:8px}
+.ft a:hover{color:var(--sun)}
+@media(max-width:760px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="cta" id="contact" data-shape="sphere" data-label="Contact">
+<div class="wrap">
+<h2>Let's make your<br>brand <em class="s">move<span class="dot"></span></em></h2>
+<div class="row"><a class="pill w" href="https://wa.me/918109473168?text=Hi%20thewebsetu!%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Start a project</a><a class="pill" href="https://wa.me/918109473168" target="_blank" rel="noopener">Message on WhatsApp</a><a class="pill" href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener">LinkedIn</a></div>
+<footer class="ft">
+<div><h4>Contact</h4><a href="https://wa.me/918109473168" target="_blank" rel="noopener">WhatsApp +91 81094 73168</a><a href="https://www.instagram.com/thewebsetu" target="_blank" rel="noopener">Instagram @thewebsetu</a></div>
+<div><h4>Pages</h4><a href="#services">Services</a><a href="#work">Work</a><a href="#games">Games</a><a href="#pricing">Pricing</a><a href="#about">About</a></div>
+<div><h4>Follow</h4><a href="https://www.instagram.com/thewebsetu" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener">LinkedIn</a></div>
+<div style="text-align:right"><h4>© <span id="yr"></span> thewebsetu</h4><a href="#top">Back to top ↑</a></div>
+</footer>
+</div>
+</section>
+
+<style>
+.tl{position:fixed;left:0;right:0;bottom:0;z-index:45;height:56px;background:linear-gradient(transparent,rgba(0,0,0,.85) 45%);font-size:12px;color:#8a8a86;pointer-events:none}
+.tl .wrap{height:100%;display:flex;align-items:end;gap:20px;padding-bottom:12px}
+.tl .tcd{color:var(--ink);font-variant-numeric:tabular-nums;flex:none;width:84px}
+.tl .trk{position:relative;flex:1;height:30px;background:repeating-linear-gradient(90deg,#3a3a3a 0 1px,transparent 1px 12px) bottom/100% 6px no-repeat}
+.tl .trk a{position:absolute;top:0;padding-left:6px;border-left:1px solid #4a4a4a;text-decoration:none;pointer-events:auto;line-height:1;white-space:nowrap}
+.tl .trk a.on{color:var(--ink)}
+.tl .ph{position:absolute;bottom:0;width:9px;height:9px;margin-left:-4px;border-radius:50%;background:var(--sun);box-shadow:0 0 12px var(--sun)}
+.tl .cur{flex:none;color:var(--ink);width:70px;text-align:right}
+.fab{position:fixed;right:18px;bottom:70px;z-index:46;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.fab svg{width:30px;height:30px}
+@media(max-width:700px){.tl .trk a{display:none}}
+</style>
+<div class="tl" aria-hidden="true"><div class="wrap"><span class="tcd" id="tcd">00:00:00:00</span><div class="trk" id="trk"><span class="ph" id="ph"></span></div><span class="cur" id="cur">Intro</span></div></div>
+<a class="fab" href="https://wa.me/918109473168" target="_blank" rel="noopener" aria-label="Chat with thewebsetu on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.8A13 13 0 1 0 16 3Z" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M11.5 10.5c.4-.9 1.4-1 1.8-.2l1.2 2.4c.2.5 0 1-.3 1.3l-.7.7c.9 1.8 2.3 3.2 4.1 4.1l.7-.7c.4-.4.9-.5 1.3-.3l2.4 1.2c.8.4.7 1.4-.2 1.8-1.6.8-3.6.6-6-1-2.2-1.4-3.8-3.3-4.6-5.4-.6-1.5-.3-2.8.3-3.9Z" fill="#fff"/></svg></a>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WA='https://wa.me/918109473168?text=';
+const inr=n=>'₹'+n.toLocaleString('en-IN');
+$('yr').textContent=new Date().getFullYear();
+
+/* loader */
+const ld=$('ld');
+if(RM){ld.classList.add('out')}else{let n=0;const t0=performance.now();const tick=now=>{n=Math.min(100,Math.round((now-t0)/11));$('ldn').textContent=n;if(n<100)requestAnimationFrame(tick);else setTimeout(()=>ld.classList.add('out'),180)};requestAnimationFrame(tick)}
+
+/* header */
+const hdr=$('hdr');
+
+/* word reveal */
+const rv=$('rv');rv.innerHTML=rv.textContent.split(' ').map(w=>'<span>'+w+'</span>').join(' ');
+const words=[...rv.children];
+
+/* work */
+const WORK=[
+{n:'Rishikesh: Ganga Aarti',u:'aartigame.online',k:'Game',d:'3D browser game',v:'assets/aarti.mp4',p:'assets/aarti-poster.jpg'},
+{n:'Ecomind Studio',u:'interiors-2pcvo1v43-aroras1.vercel.app',k:'Website',d:'Sustainable architecture studio',i:'assets/ecomind-live.jpg'},
+{n:'Veltrix Creative Co.',u:'veltrixcreative.online',k:'Website + 3D',d:'Creative agency with a 3D services scene',i:'assets/veltrix.jpg'},
+{n:'Virasat – A Designer Studio',u:'virasatadesignerstudio.store',k:'Website',d:'Ethnic-wear label',i:'assets/virasat.jpg'},
+{n:'Arnav Arora',u:'arnavarora.online',k:'Portfolio',d:'Interactive founder portfolio',i:'assets/arnav.jpg'},
+{n:'ARORATHON Invest',u:'arorathon.online',k:'Platform',d:'Investment education platform',i:'assets/arorathon.jpg'},
+{n:'Avenquo Studio',u:'avenquo.online',k:'Website',d:'Editorial studio website',i:'assets/avenquo.jpg'}];
+const tc=i=>{const s=31+i*9;return '00:00:'+String(s%60).padStart(2,'0')+':00'};
+$('reel').innerHTML=WORK.map((w,i)=>'<article><div class="tc">'+tc(i)+'</div><a href="https://'+w.u+'" target="_blank" rel="noopener" style="text-decoration:none"><div class="shot"><div class="bar"><s></s><s></s><s></s><em>'+w.u+'</em></div>'+(w.v?'<video src="'+w.v+'" poster="'+w.p+'" muted loop playsinline autoplay preload="none" aria-label="'+w.n+' trailer"></video>':'<img src="'+w.i+'" alt="Homepage of '+w.n+'" loading="lazy">')+'</div><h3>'+w.n+'</h3></a><div class="meta"><span>'+w.k+'</span><span>'+w.d+'</span><a href="https://'+w.u+'" target="_blank" rel="noopener">Visit ↗</a></div></article>').join('');
+const reel=$('reel');const step=d=>reel.scrollBy({left:d*(reel.querySelector('article').offsetWidth+26),behavior:RM?'auto':'smooth'});
+$('wp').addEventListener('click',()=>step(-1));$('wn').addEventListener('click',()=>step(1));
+reel.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+/* game video */
+const gv=$('gvid'),gb=$('gbtn');
+gb.addEventListener('click',()=>{if(gv.paused){gv.play().catch(()=>{});gb.textContent='Pause'}else{gv.pause();gb.textContent='Play'}});
+if(RM){gv.removeAttribute('autoplay');gv.pause();gb.textContent='Play';document.querySelectorAll('.reel video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
+
+/* pricing */
+const PL=[
+{id:'s',k:'Starter',h:'3–4 page website',lo:6000,hi:6000,p:'For small businesses and new studios that need a clean online presence.',f:['Home, About, Services & Contact','Mobile-friendly design','Contact / WhatsApp button']},
+{id:'b',k:'Business',h:'10 page website',lo:10000,hi:10000,p:'For growing businesses that want to show more services, work and details.',f:['Up to 10 custom pages','Gallery / portfolio section','Mobile-friendly design']},
+{id:'p',k:'Product / service',h:'Product or service website',lo:10000,hi:15000,p:'Built to showcase products or services and turn visitors into customers.',f:['Product / service listings','Enquiry or booking flow','Price depends on scope']}];
+let pl='b';const mo=(a,b)=>a===b?inr(a):inr(a)+' – '+inr(b);
+const drawPr=()=>{
+$('pr').innerHTML=PL.map(x=>'<button type="button" data-p="'+x.id+'" aria-pressed="'+(pl===x.id)+'"><span class="k">'+x.k+'</span><h3>'+x.h+'</h3><span class="amt">'+mo(x.lo,x.hi)+' <small>one-time</small></span><p>'+x.p+'</p><ul>'+x.f.map(f=>'<li>'+f+'</li>').join('')+'</ul></button>').join('');
+const x=PL.find(q=>q.id===pl),a=$('a3').checked?5000:0,t=mo(x.lo+a,x.hi+a);$('tot').textContent=t;
+$('pwa').href=WA+encodeURIComponent('Hi thewebsetu! I\'m interested in the '+x.k+' plan ('+x.h+')'+(a?' with the 3D experience add-on':'')+'. Estimate: '+t+'.');
+};
+$('pr').addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(b){pl=b.dataset.p;drawPr()}});
+$('a3').addEventListener('change',drawPr);drawPr();
+
+/* timeline */
+const secs=[...document.querySelectorAll('[data-label]')];
+const marks=[];let last='';
+secs.forEach(s=>{if(s.dataset.label!==last){marks.push({l:s.dataset.label,el:s});last=s.dataset.label}});
+const trk=$('trk');
+const placeMarks=()=>{const H=document.documentElement.scrollHeight-innerHeight;trk.querySelectorAll('a').forEach(a=>a.remove());marks.forEach(m=>{const a=document.createElement('a');a.href='#'+(m.el.id||m.el.parentElement.id||'top');a.textContent=m.l;a.style.left=Math.min(96,Math.max(0,(m.el.offsetTop/H)*100))+'%';a.tabIndex=-1;m.a=a;trk.appendChild(a)})};
+
+/* particles */
+const cv=$('fx'),cx=cv.getContext('2d');const N=innerWidth<700?1400:2600;
+const R=()=>Math.random()*2-1;
+const surf=(w,h,fn)=>{const out=[];for(let i=0;i<w;i++)out.push(fn(Math.random(),Math.random()));return out};
+const S={
+sphere:i=>{const y=1-(i/(N-1))*2,r=Math.sqrt(1-y*y),t=i*2.39996;return[Math.cos(t)*r,y,Math.sin(t)*r]},
+laptop:i=>{const u=Math.random(),v=Math.random();if(i%2){const a=-1.05;return[(u*2-1)*1.15,v*1.25*Math.cos(.25)-0.05,-(v*1.25*Math.sin(.25))-0.55]}return[(u*2-1)*1.15,-0.05,(v*1.1)-0.55]},
+bag:i=>{if(i%7===0){const t=Math.random()*Math.PI;return[Math.cos(t)*.38,0.62+Math.sin(t)*.42,0]}const f=i%3,u=Math.random()*2-1,v=Math.random()*2-1;if(f===0)return[u*.75,v*.75-0.1,(i%2?1:-1)*.32];if(f===1)return[(i%2?1:-1)*.75,v*.75-0.1,u*.32];return[u*.75,(i%2?.65:-.85),v*.32]},
+gem:i=>{const top=i%3!==0;const t=Math.random()*Math.PI*2,k=Math.floor(t/(Math.PI/4));const a0=k*Math.PI/4,a1=a0+Math.PI/4,f=(t-a0)/(Math.PI/4);const ex=Math.cos(a0)*(1-f)+Math.cos(a1)*f,ez=Math.sin(a0)*(1-f)+Math.sin(a1)*f;if(top){const h=Math.random();const r=1-h*.45;return[ex*r,0.15+h*.45,ez*r]}const h=Math.random();return[ex*(1-h),0.15-h*1.25,ez*(1-h)]},
+pad:i=>{let x,y;for(;;){x=Math.random()*2.4-1.2;y=Math.random()*1.3-.65;const inR=Math.abs(x)<.8&&Math.abs(y)<.42,inL=(x+.8)**2+(y+.05)**2<.26,inRt=(x-.8)**2+(y+.05)**2<.26;if(inR||inL||inRt)break}let z=(i%2?.14:-.14);const dp=(Math.abs(x+.72)<.06&&Math.abs(y-.04)<.2)||(Math.abs(y-.04)<.06&&Math.abs(x+.72)<.2);const bt=[[.62,.04],[.86,.04],[.74,.16],[.74,-.08]].some(b=>(x-b[0])**2+(y-b[1])**2<.004);if(dp||bt)z=.24;return[x,-y,z]},
+atom:i=>{if(i%5===0){const p=S.sphere(i);return[p[0]*.2,p[1]*.2,p[2]*.2]}const k=i%3,t=Math.random()*Math.PI*2;let x=Math.cos(t)*1.15,y=Math.sin(t)*.38,z=0;const a=k*Math.PI/3;return[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a),(Math.random()-.5)*.05]},
+scatter:i=>{const p=S.sphere(i);const r=1.6+Math.random()*1.2;return[p[0]*r,p[1]*r,p[2]*r]}};
+S['sphere-s']=i=>{const p=S.sphere(i);return[p[0]*.62+.55,p[1]*.62,p[2]*.62]};
+const shapes={};Object.keys(S).forEach(k=>{shapes[k]=Array.from({length:N},(_,i)=>S[k](i))});
+const pts=shapes.sphere.map(p=>[p[0]*3*R(),p[1]*3,p[2]*3]);
+const col=Array.from({length:N},(_,i)=>i%4===0?'245,158,11':(i%9===0?'255,120,60':'242,242,240'));
+const jit=Array.from({length:N},()=>[R()*.012,R()*.012,R()*.012]);
+let target='sphere',rot=0,mx=0,my=0,W=0,Hh=0,dpr=1;
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;Hh=cv.clientHeight;cv.width=W*dpr;cv.height=Hh*dpr};
+const ro=new ResizeObserver(()=>{size();placeMarks()});ro.observe(document.body);size();
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const draw=()=>{
+cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,Hh);
+const tg=shapes[target]||shapes.sphere;const sc=Math.min(W,Hh)*.34;const ox=W*.5,oy=Hh*.48;
+rot+=RM?0:.0035;const ry=rot+mx*.6,rx=-.18+my*.35;const cy=Math.cos(ry),sy=Math.sin(ry),cxr=Math.cos(rx),sxr=Math.sin(rx);
+const ease=RM?1:.055;
+for(let i=0;i<N;i++){const p=pts[i],t=tg[i];p[0]+=(t[0]+jit[i][0]-p[0])*ease;p[1]+=(t[1]+jit[i][1]-p[1])*ease;p[2]+=(t[2]+jit[i][2]-p[2])*ease;
+let x=p[0]*cy-p[2]*sy,z=p[0]*sy+p[2]*cy,y=p[1]*cxr-z*sxr;z=p[1]*sxr+z*cxr;
+const f=3.2/(3.2+z),X=ox+x*sc*f,Y=oy-y*sc*f;const a=Math.max(.12,Math.min(1,.75-z*.35));const s=Math.max(.8,1.9*f);
+cx.fillStyle='rgba('+col[i]+','+a.toFixed(2)+')';cx.fillRect(X,Y,s,s)}
+};
+let raf=0;const loop=()=>{draw();raf=requestAnimationFrame(loop)};
+if(RM){draw()}else loop();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(raf);else if(!RM)loop()});
+
+/* scroll */
+const onScroll=()=>{
+const y=scrollY,H=document.documentElement.scrollHeight-innerHeight,p=H>0?y/H:0;
+hdr.classList.toggle('solid',y>40);
+const tot=46*30,f=Math.round(p*tot),s=Math.floor(f/30),fr=f%30;$('tcd').textContent='00:00:'+String(s).padStart(2,'0')+':'+String(fr).padStart(2,'0');
+$('ph').style.left=(p*100)+'%';
+let cur=secs[0];const mid=innerHeight*.5;for(const s of secs){const r=s.getBoundingClientRect();if(r.top<=mid&&r.bottom>mid){cur=s;break}}
+if(cur){if(cur.dataset.shape&&target!==cur.dataset.shape){target=cur.dataset.shape;if(RM)draw()}$('cur').textContent=cur.dataset.label;marks.forEach(m=>m.a&&m.a.classList.toggle('on',m.l===cur.dataset.label))}
+const r=rv.getBoundingClientRect(),q=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));const n=Math.round(q*words.length);
+words.forEach((w,i)=>w.style.opacity=i<n?1:.15);
+};
+addEventListener('scroll',onScroll,{passive:true});placeMarks();onScroll();
+}
+</script>
+</body>
+</html>

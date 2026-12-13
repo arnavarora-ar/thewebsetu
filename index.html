@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thewebsetu</title>
+<meta name="claude:search" content="Website for thewebsetu, a digital studio by Arnav Arora that builds websites, 3D web experiences and browser games. A black, cinematic page with huge type, a morphing particle shape that changes for each service, a timecode scrubber at the bottom, real screenshots of past work, a game trailer, a price calculator and WhatsApp, Instagram and LinkedIn contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#F2F2F0;--mute:#9a9a96;--line:rgba(242,242,240,.14);--card:#0d0d0d;--sun:#F59E0B}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:500;line-height:1;margin:0;letter-spacing:-.04em}
+em.s{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{padding-inline:max(5vw,16px);max-width:1440px;margin:0 auto;position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.pill:hover{background:rgba(242,242,240,.08)}
+.pill.w{background:var(--ink);color:#000;border-color:var(--ink)}
+.pill.w:hover{background:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:99px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wm" viewBox="0 0 1840 288"><path fill="currentColor" fill-rule="evenodd" d="M1209.2 267.9C1195.8 265.3 1179.9 257.8 1172.0 250.4C1165.5 244.4 1158.4 233.6 1155.4 225.4C1152.9 218.8 1150.2 205.0 1150.1 198.3C1149.9 192.2 1150.7 192.0 1175.9 192.0C1192.6 192.0 1199.0 192.3 1200.1 193.2C1201.0 193.9 1202.2 197.3 1202.9 200.7C1205.1 212.0 1212.3 222.1 1221.9 227.2L1225.1 229.0L1224.5 248.2C1224.1 258.8 1223.6 267.8 1223.3 268.2C1222.8 269.2 1214.8 269.0 1209.2 267.9ZM1237.2 267.9C1235.9 266.5 1235.4 232.4 1236.8 230.3C1237.2 229.7 1238.9 228.8 1240.5 228.5C1244.2 227.6 1249.6 224.5 1253.3 221.1C1262.4 212.8 1263.4 195.8 1255.5 185.4C1251.8 180.5 1245.0 176.4 1220.5 164.1C1179.0 143.3 1167.0 132.6 1158.5 109.0C1156.3 102.9 1155.7 99.2 1155.3 88.8C1154.6 73.7 1156.2 65.6 1161.9 54.7C1168.4 42.0 1184.1 28.2 1197.5 23.1C1204.8 20.4 1218.4 17.7 1220.9 18.5C1223.7 19.3 1224.0 21.7 1224.0 41.6C1224.0 61.4 1223.9 61.7 1217.7 64.5C1213.1 66.7 1206.3 75.0 1205.4 79.7C1204.4 85.1 1206.9 93.7 1210.8 98.4C1216.6 105.3 1224.6 110.1 1254.5 124.6C1275.9 134.9 1293.6 147.9 1301.1 158.9C1311.6 174.1 1315.6 191.3 1313.0 209.6C1310.1 230.2 1295.1 250.9 1276.0 260.5C1265.0 266.0 1240.1 270.7 1237.2 267.9ZM1726.4 268.0C1702.1 264.7 1679.3 250.2 1670.0 232.0C1664.2 220.6 1663.9 218.6 1662.9 185.5C1661.7 148.0 1662.7 24.1 1664.2 22.2C1665.7 20.5 1713.0 20.4 1714.8 22.2C1715.7 23.1 1716.0 45.1 1716.0 115.0C1716.0 172.3 1716.4 207.8 1717.0 210.0C1718.5 215.1 1726.4 222.6 1732.4 224.6C1735.2 225.5 1738.1 226.7 1738.8 227.3C1739.7 228.0 1740.0 233.1 1740.0 246.4C1740.0 259.4 1739.6 265.1 1738.8 266.3C1737.1 268.5 1733.7 268.9 1726.4 268.0ZM1750.6 265.9C1749.9 262.7 1749.1 229.8 1749.7 228.2C1750.0 227.5 1751.9 226.1 1754.1 225.0C1759.6 222.1 1765.1 217.1 1766.6 213.3C1767.8 210.7 1768.0 192.9 1768.0 116.7C1768.0 45.5 1768.3 23.1 1769.2 22.2C1770.1 21.3 1777.2 21.0 1795.2 21.0C1818.6 21.0 1820.0 21.1 1821.0 22.9C1821.7 24.2 1822.0 55.0 1822.0 115.7C1822.0 210.9 1822.0 211.9 1817.6 223.9C1812.5 237.8 1796.5 254.8 1782.5 260.9C1775.0 264.2 1763.9 267.3 1757.8 267.7C1751.4 268.2 1751.1 268.2 1750.6 265.9ZM69.7 265.8C68.1 264.6 68.0 258.1 68.0 171.2C68.0 119.9 68.2 77.5 68.5 76.9C68.9 76.4 79.8 76.0 94.5 76.0C116.6 76.0 119.9 76.2 120.4 77.6C120.7 78.5 121.0 120.2 121.0 170.3C121.0 241.8 120.7 262.0 119.7 264.0L118.4 266.5L94.9 266.8C77.2 267.0 71.0 266.7 69.7 265.8ZM191.7 265.2C190.1 263.5 190.0 253.6 190.0 143.8C190.0 42.3 190.2 24.1 191.4 23.1C193.6 21.3 240.4 20.3 242.5 22.0C243.8 23.1 244.0 36.4 244.0 143.6C244.0 251.6 243.8 264.0 242.4 265.4C241.1 266.8 237.4 267.0 217.1 267.0C195.3 267.0 193.2 266.8 191.7 265.2ZM300.6 265.5C299.2 264.0 299.0 258.8 299.0 215.5C299.0 172.9 298.8 167.0 297.4 165.6C296.1 164.3 293.0 164.0 280.2 163.9C257.9 163.6 257.2 163.6 256.1 162.5C255.6 161.9 255.0 153.5 254.7 143.6C254.1 120.1 252.3 121.9 276.6 122.1C293.0 122.2 295.3 122.0 297.0 120.5C298.9 118.8 299.0 117.0 299.0 71.0C299.0 35.3 299.3 23.1 300.2 22.2C301.9 20.5 348.1 20.5 349.8 22.2C350.7 23.1 351.0 51.4 351.0 143.6C351.0 254.1 350.9 263.9 349.3 265.1C348.1 266.2 342.4 266.6 325.0 266.8C305.1 267.1 302.0 266.9 300.6 265.5ZM389.6 265.4C388.2 264.0 388.0 251.6 388.0 143.5C388.0 25.5 388.0 23.0 389.9 22.0C391.1 21.4 401.1 21.0 415.3 21.0C434.3 21.0 439.0 21.3 439.9 22.4C441.8 24.7 442.0 263.1 440.1 265.4C438.9 266.8 435.7 267.0 414.9 267.0C394.6 267.0 390.9 266.8 389.6 265.4ZM453.2 265.8C451.5 264.1 451.5 223.4 453.2 222.3C453.9 221.9 469.7 221.4 488.2 221.2C521.0 220.9 522.0 221.0 524.0 223.0C525.9 224.9 526.0 226.2 526.0 244.3C526.0 261.8 525.8 263.9 524.2 265.3C522.5 266.8 518.6 267.0 488.4 267.0C463.3 267.0 454.1 266.7 453.2 265.8ZM612.8 266.0C609.2 265.7 605.9 265.2 605.6 264.9C604.7 264.0 592.1 217.9 587.9 200.0C587.2 196.9 574.9 148.6 562.6 101.0C560.2 91.4 556.9 79.0 555.4 73.5C554.0 68.0 552.2 61.0 551.5 58.0C550.7 55.0 549.4 49.4 548.5 45.5C547.6 41.6 546.4 36.7 545.8 34.5C545.2 32.3 544.7 28.7 544.6 26.5L544.5 22.5L554.0 21.9C559.2 21.5 570.4 21.2 578.8 21.1C593.7 21.0 594.1 21.0 595.0 23.2C595.9 25.5 597.9 33.6 602.0 52.5C607.0 76.0 609.3 86.2 612.2 98.0C613.8 104.9 615.5 112.5 616.0 115.0C616.5 117.5 617.5 122.0 618.3 125.0C619.1 128.0 620.7 135.2 622.0 141.0C623.2 146.8 624.8 153.5 625.5 156.0C626.2 158.5 628.0 165.9 629.5 172.5C630.9 179.1 632.9 187.9 634.0 192.0C635.0 196.1 637.0 204.9 638.5 211.5C640.0 218.1 641.9 226.0 642.7 229.0C643.5 232.0 644.2 236.6 644.2 239.2C644.2 245.3 640.2 263.0 638.3 265.0C636.8 266.6 625.5 267.1 612.8 266.0ZM701.9 265.2C700.8 264.5 700.0 263.2 700.0 262.4C700.0 261.6 699.1 258.1 698.0 254.7C695.1 245.7 693.5 239.9 690.0 227.0C688.3 220.7 686.3 213.2 685.5 210.5C681.3 195.5 677.0 179.4 675.0 171.0C669.9 149.0 662.0 124.6 659.2 121.8C658.4 121.0 657.6 121.1 656.4 122.1C654.0 124.1 655.4 136.5 659.6 149.7C661.4 155.7 663.0 162.6 663.0 165.1C663.0 167.6 661.6 175.1 659.9 181.6C658.2 188.1 656.0 196.9 655.0 201.0C654.0 205.1 652.6 209.8 652.0 211.4C650.4 215.8 648.8 213.3 646.1 202.0C644.9 196.8 643.0 189.1 642.0 185.0C641.0 180.9 638.9 171.9 637.5 165.0C634.6 151.4 634.7 144.4 637.7 130.5C638.5 126.7 639.8 120.6 640.5 117.0C641.2 113.4 642.8 106.2 644.0 101.0C645.2 95.8 647.0 87.7 648.0 83.0C649.0 78.3 650.5 71.6 651.3 68.0C652.1 64.4 653.5 58.1 654.4 54.0C655.3 49.9 656.9 43.1 658.0 39.0C659.0 34.9 660.2 29.5 660.7 27.0C661.7 21.2 664.2 20.0 673.0 20.9L679.5 21.5L681.7 27.5C682.9 30.8 683.9 34.5 683.9 35.7C684.0 37.0 684.9 40.8 686.0 44.2C688.4 51.5 691.0 60.4 694.1 71.0C695.2 75.1 696.8 80.5 697.6 83.0C702.8 99.7 707.4 116.5 714.1 143.4C715.8 150.0 717.7 156.9 718.5 158.9C719.2 160.9 720.8 165.9 722.0 170.0C725.2 180.7 728.0 189.9 729.5 194.5C730.2 196.7 732.0 202.8 733.5 208.0C735.0 213.2 737.1 220.4 738.1 223.9C740.5 231.9 740.5 237.4 738.1 248.0C737.0 252.7 735.8 258.2 735.5 260.2C735.2 262.3 734.1 264.4 733.2 264.9C730.3 266.4 704.0 266.7 701.9 265.2ZM813.0 265.0C811.0 263.0 811.0 261.7 811.0 144.2C811.0 43.9 811.2 25.1 812.4 23.5C813.7 21.7 815.6 21.5 837.4 21.2C855.2 20.9 861.4 21.1 862.5 22.0C863.8 23.1 864.0 38.1 864.0 143.6C864.0 251.6 863.8 264.0 862.4 265.4C861.1 266.8 857.4 267.0 837.9 267.0C816.3 267.0 814.9 266.9 813.0 265.0ZM877.2 265.5C875.0 263.9 875.0 263.5 875.0 244.0C875.0 224.6 875.1 224.1 877.2 222.6C879.1 221.2 884.2 221.0 912.6 221.0C938.0 221.0 946.0 221.3 946.8 222.3C948.3 224.1 948.7 263.7 947.2 265.2C946.4 266.0 936.2 266.5 912.8 266.7C883.2 267.1 879.3 267.0 877.2 265.5ZM974.9 265.6L972.5 264.4L972.2 144.9C972.0 50.3 972.3 25.1 973.2 23.8C974.3 22.3 977.7 22.1 998.3 21.8C1018.4 21.6 1022.3 21.8 1023.0 23.0C1023.6 23.9 1024.0 72.2 1024.0 144.2C1024.0 252.7 1023.9 264.0 1022.4 265.5C1021.0 266.8 1017.8 267.0 999.0 266.9C984.5 266.9 976.5 266.4 974.9 265.6ZM1038.0 266.1L1035.5 265.4L1035.2 246.0C1035.0 233.2 1035.3 226.3 1036.0 225.6C1036.7 224.9 1042.3 224.5 1050.0 224.4C1062.2 224.3 1063.1 224.2 1066.9 221.7C1071.2 218.8 1076.0 212.4 1077.8 207.1C1079.2 203.2 1079.3 187.6 1078.1 181.1C1076.9 175.3 1072.5 169.2 1066.7 165.6C1062.3 162.9 1061.1 162.7 1048.8 162.1L1035.5 161.5L1035.2 143.6C1035.0 131.7 1035.3 125.3 1036.1 124.4C1036.9 123.5 1040.0 123.1 1047.8 123.3C1060.4 123.5 1064.2 122.4 1069.3 117.2C1074.8 111.6 1076.3 107.1 1076.8 94.4C1077.2 83.9 1077.1 82.9 1074.6 77.7C1069.8 67.4 1064.7 65.0 1048.0 65.0C1041.1 65.0 1037.0 64.6 1036.2 63.8C1035.3 62.9 1035.0 56.9 1035.0 42.8C1035.0 24.1 1035.1 23.0 1037.0 22.0C1039.5 20.7 1071.3 21.5 1080.8 23.1C1103.7 27.0 1121.0 45.5 1126.7 72.4C1129.5 85.7 1126.9 104.8 1120.7 115.0C1115.1 124.4 1105.9 133.6 1098.5 137.1C1094.6 139.0 1094.1 141.7 1097.4 143.0C1104.9 145.9 1106.6 147.0 1113.5 152.6C1119.2 157.3 1126.3 167.0 1128.6 173.3C1132.7 184.3 1134.2 202.0 1131.9 213.2C1126.5 239.9 1108.9 258.8 1084.2 264.6C1077.2 266.3 1043.0 267.4 1038.0 266.1ZM1340.0 265.1C1339.3 263.8 1339.0 224.1 1339.0 143.6C1339.0 36.3 1339.2 24.0 1340.6 22.6C1341.9 21.2 1345.7 21.0 1366.9 21.0C1385.6 21.0 1392.0 21.3 1392.8 22.3C1393.5 23.1 1393.9 54.6 1394.0 117.0C1394.3 260.0 1394.3 263.6 1392.4 265.4C1391.1 266.8 1387.3 267.0 1366.0 267.0C1342.4 267.0 1341.0 266.9 1340.0 265.1ZM1405.6 265.4C1404.2 264.1 1404.0 260.7 1404.0 244.0C1404.0 227.3 1404.2 223.9 1405.6 222.6C1406.9 221.2 1411.6 221.0 1441.8 221.0C1461.9 221.0 1477.1 221.4 1478.0 222.0C1479.2 222.8 1479.6 226.5 1479.8 243.1C1480.1 261.0 1479.9 263.4 1478.4 265.1C1476.8 266.9 1474.8 267.0 1441.9 267.0C1411.6 267.0 1406.9 266.8 1405.6 265.4ZM1544.6 265.4C1543.2 264.0 1543.0 254.3 1542.9 175.2C1542.8 126.4 1542.7 84.8 1542.8 82.8C1542.8 75.6 1541.2 76.0 1569.4 76.0C1590.5 76.0 1595.0 76.2 1595.7 77.4C1596.1 78.2 1596.3 120.8 1596.0 172.0C1595.6 253.3 1595.3 265.2 1594.0 266.0C1593.2 266.5 1582.2 267.0 1569.3 267.0C1549.6 267.0 1545.9 266.8 1544.6 265.4ZM744.5 203.8C743.5 201.0 736.2 178.2 734.0 171.0C732.8 166.9 731.0 161.0 730.0 158.0C729.0 155.0 727.2 149.1 726.0 145.0C724.8 140.9 723.3 135.7 722.6 133.5C717.7 118.3 717.8 113.2 723.2 89.0C724.8 81.6 726.8 72.6 727.5 69.0C728.2 65.4 729.3 60.2 729.9 57.5C732.1 47.5 734.9 33.4 735.5 29.3C736.7 21.2 735.8 21.5 763.2 21.5L787.5 21.5L787.4 26.0C787.3 30.2 784.9 41.7 780.0 62.0C777.2 73.6 775.5 80.7 773.0 92.5C771.8 98.0 770.3 104.8 769.6 107.5C768.8 110.2 767.4 116.3 766.5 121.0C765.5 125.7 764.1 132.0 763.3 135.0C762.5 138.0 761.2 143.4 760.5 147.0C759.8 150.6 757.6 160.0 755.6 168.0C753.7 176.0 751.1 187.4 749.8 193.4C747.7 203.4 745.8 207.2 744.5 203.8ZM453.8 162.6C451.8 160.7 451.3 124.6 453.1 122.4C454.0 121.3 459.5 121.0 481.0 121.0C505.1 121.0 508.0 121.2 510.0 122.8C512.1 124.5 512.1 125.1 511.8 142.7C511.6 155.9 511.1 161.3 510.2 162.2C509.2 163.2 502.4 163.6 482.1 163.8C459.5 164.0 455.0 163.9 453.8 162.6ZM876.3 162.8C875.2 161.0 875.0 124.9 876.1 122.8C877.0 121.1 879.4 121.0 904.1 121.0L931.0 121.0L931.9 123.2C932.3 124.5 932.5 133.6 932.4 143.5C932.1 159.1 931.8 161.7 930.3 162.8C929.1 163.7 921.9 164.0 902.9 164.0C883.4 164.0 876.9 163.7 876.3 162.8ZM1405.2 162.8C1404.4 162.0 1404.0 156.0 1404.0 142.5C1404.0 129.0 1404.4 123.0 1405.2 122.2C1407.0 120.4 1461.0 120.5 1463.2 122.2C1465.0 123.6 1465.6 131.5 1465.2 150.2C1465.0 158.3 1464.6 161.2 1463.4 162.4C1462.1 163.8 1458.0 164.0 1434.1 164.0C1413.9 164.0 1406.1 163.7 1405.2 162.8ZM1264.2 90.8C1263.7 90.1 1262.7 87.5 1262.0 85.0C1258.8 73.0 1253.0 66.5 1242.6 63.0C1239.0 61.8 1235.7 60.3 1235.3 59.7C1234.9 59.0 1234.7 50.0 1234.9 39.5C1235.1 25.3 1235.5 20.1 1236.5 19.1C1237.6 18.0 1239.5 17.9 1247.7 18.9C1263.9 20.9 1277.7 26.9 1287.8 36.4C1291.5 39.8 1300.0 50.6 1300.0 51.8C1300.0 52.2 1301.1 54.6 1302.5 57.2C1305.7 63.3 1309.0 76.9 1309.0 84.2C1309.0 88.8 1308.6 90.1 1307.1 91.0C1304.1 92.5 1265.5 92.3 1264.2 90.8ZM23.5 66.0L17.5 65.5L16.9 56.5C15.9 43.8 15.9 24.7 16.8 23.4C17.6 22.0 168.7 21.0 170.8 22.3C172.3 23.3 172.5 62.6 171.0 65.0C170.2 66.3 161.2 66.5 99.8 66.5C61.1 66.5 26.8 66.3 23.5 66.0ZM453.8 66.0C452.2 65.0 452.0 62.8 452.0 43.9L452.0 23.0L454.4 22.0C455.8 21.5 471.7 21.1 489.8 21.0C517.0 21.0 522.9 21.2 523.9 22.4C524.6 23.3 525.3 30.6 525.6 43.1C526.1 59.5 526.0 62.8 524.7 64.5C523.3 66.4 521.7 66.5 489.3 66.8C466.3 67.0 454.9 66.7 453.8 66.0ZM876.6 65.7C875.4 64.7 875.1 60.8 874.8 44.2C874.5 25.0 874.6 23.8 876.4 22.4C879.4 20.3 944.2 20.3 946.0 22.5C947.8 24.7 948.6 62.0 946.8 64.1C945.7 65.6 941.4 65.8 911.8 66.3C887.0 66.7 877.8 66.5 876.6 65.7ZM1405.2 65.9C1403.5 64.1 1403.5 23.9 1405.2 22.2C1406.7 20.7 1475.7 20.5 1478.0 22.0C1479.3 22.8 1479.5 26.3 1479.5 43.4C1479.5 58.9 1479.2 64.2 1478.2 65.2C1476.3 67.1 1407.1 67.8 1405.2 65.9ZM1543.6 66.3C1510.3 66.1 1495.3 65.6 1494.3 64.9C1492.5 63.3 1492.4 24.7 1494.2 23.2C1496.2 21.6 1642.7 20.5 1644.6 22.1C1645.7 23.0 1646.0 27.2 1646.0 44.1C1646.0 64.9 1646.0 65.1 1643.8 65.9C1641.5 66.8 1630.8 66.8 1543.6 66.3Z"/></symbol></svg>
+
+<style>
+#fx{position:fixed;top:0;right:0;width:62vw;height:100vh;z-index:1;pointer-events:none}
+.grain{position:fixed;inset:-50%;z-index:50;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+#ld{position:fixed;inset:0;z-index:60;background:#000;display:flex;align-items:center;justify-content:center;transition:opacity .6s}
+#ld.out{opacity:0;pointer-events:none}
+#ld i{width:22px;height:22px;border-radius:50%;background:var(--sun);box-shadow:0 0 60px 20px rgba(245,158,11,.25);animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(.7);opacity:.7}}
+#ld b{position:absolute;left:max(5vw,16px);bottom:0;font:500 clamp(90px,16vw,200px)/1 Inter,sans-serif;letter-spacing:-.06em;color:#2a2a2a}
+#ld small{position:absolute;right:max(5vw,16px);bottom:28px;color:#555}
+.wml{display:block;height:16px;width:auto;aspect-ratio:1840/288}
+@media(max-width:860px){#fx{width:100vw;opacity:.45}}
+</style>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="ld" aria-hidden="true"><i></i><b id="ldn">0</b><small><svg class="wml" viewBox="0 0 1840 288" role="img" aria-label="thewebsetu"><use href="#wm"/></svg></small></div>
+
+<style>
+header.top{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s}
+header.top.solid{background:rgba(0,0,0,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header.top .wrap{display:flex;align-items:center;gap:22px;height:76px}
+.mark{display:flex;align-items:center;text-decoration:none;color:var(--ink)}
+.wmk{display:block;height:24px;width:auto;aspect-ratio:1840/288}
+header.top nav{margin-left:auto;display:flex;gap:26px;font-size:15px;font-weight:500}
+header.top nav a{text-decoration:none;opacity:.9}
+header.top nav a:hover{opacity:1;color:var(--sun)}
+.ic{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;text-decoration:none}
+.ic svg{width:18px;height:18px}
+@media(max-width:900px){header.top nav{display:none}.mark{margin-right:auto}}
+@media(max-width:480px){.hide-s{display:none}}
+</style>
+<header class="top" id="hdr">
+<div class="wrap">
+<a class="mark" href="#top" aria-label="thewebsetu home"><svg class="wmk" viewBox="0 0 1840 288" role="img" aria-label="thewebsetu"><use href="#wm"/></svg></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#games">Games</a><a href="#pricing">Pricing</a><a href="#about">About</a></nav>
+<a class="ic hide-s" href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener" aria-label="Arnav Arora on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.84 0-2.12 1.43-2.12 2.9V21h-4V9Z"/></svg></a>
+<a class="pill w" href="https://wa.me/918109473168?text=Hi%20thewebsetu!%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Start a project</a>
+</div>
+</header>
+
+<style>
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:92px;padding-bottom:72px}
+.hero .wrap{width:100%}
+.hero .lead{max-width:30ch;font-size:clamp(17px,1.6vw,21px);color:#c9c9c5;margin:0 0 28px}
+.hero h1{font-size:clamp(58px,min(11vw,19vh),170px);letter-spacing:-.065em;line-height:.9;background:linear-gradient(180deg,#fff 30%,#8d8d8a);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.hero h1 em.s{display:block;letter-spacing:-.03em;padding-right:.1em}
+.dot{display:inline-block;width:.14em;height:.14em;border-radius:50%;background:var(--sun);margin-left:.04em}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:44px;font-size:14px;color:var(--mute)}
+.status b{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sun);margin-right:10px;animation:pulse 2s infinite}
+.status span:last-child::after{content:'';display:inline-block;width:46px;height:1px;background:var(--mute);vertical-align:middle;margin-left:12px;animation:cue 2s ease-in-out infinite;transform-origin:left}
+@keyframes cue{50%{transform:scaleX(.3)}}
+</style>
+<section class="hero" id="top" data-shape="sphere" data-label="Intro">
+<div class="wrap">
+<p class="lead">We design and build websites, 3D web experiences and browser games for brands everywhere.</p>
+<h1>We bridge brands<em class="s">online<span class="dot"></span></em></h1>
+<div class="row"><a class="pill w" href="#work">See the work</a><a class="pill" href="#pricing">See pricing</a><a class="pill" href="#games">New: Game development</a></div>
+<div class="status"><span><b></b>Available for new projects</span><span>thewebsetu by Arnav Arora</span><span>Scroll</span></div>
+</div>
+</section>
+
+<style>
+.intro{padding:16vh 0 18vh}
+.intro p{font-size:clamp(30px,4.4vw,62px);line-height:1.08;letter-spacing:-.035em;font-weight:500;max-width:21ch;margin:0}
+.intro p span{opacity:.15;transition:opacity .25s}
+</style>
+<section class="intro" id="about-intro" data-shape="sphere-s" data-label="About">
+<div class="wrap"><p id="rv">Setu means bridge. We design your website, build it fast, add 3D when it should feel alive, and even make games. Because one studio makes all of it, everything your customers see looks and moves like the same brand.</p></div>
+</section>
+
+<style>
+.svc{min-height:100vh;display:flex;align-items:center;padding:12vh 0}
+.svc .wrap{width:100%}
+.svc .txt{max-width:440px}
+.svc h2{font-size:clamp(56px,8.4vw,120px);letter-spacing:-.06em}
+.svc p{color:#bdbdb9;font-size:18px;margin:22px 0 24px}
+.svc .go{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.svc .go::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--sun)}
+.cnt{display:flex;align-items:center;gap:14px;margin-top:56px;font-size:14px;color:var(--mute)}
+.cnt b{color:var(--ink);font-weight:500}
+.cnt i{width:110px;height:1px;background:var(--line);position:relative}
+.cnt i::after{content:'';position:absolute;left:0;top:0;height:1px;background:var(--ink);width:var(--p)}
+</style>
+<div id="services">
+<section class="svc" data-shape="laptop" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>Websites</h2>
+<p>Custom websites that load fast, look premium and bring you customers. Business sites, portfolios, landing pages and redesigns.</p>
+<div class="tags"><span>Business websites</span><span>Portfolios</span><span>Landing pages</span><span>Redesigns</span><span>Mobile-first</span><span>SEO-ready</span></div>
+<a class="go" href="#work">See the websites</a>
+<div class="cnt" style="--p:25%"><span><b>1</b> of 4</span><i></i></div>
+</div></div>
+</section>
+<section class="svc" data-shape="bag" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>Product sites</h2>
+<p>Sites built to showcase products or services and turn visitors into customers, with listings, enquiries and booking flows.</p>
+<div class="tags"><span>Product listings</span><span>Service pages</span><span>Enquiry flows</span><span>Booking</span><span>WhatsApp ordering</span></div>
+<a class="go" href="#pricing">See pricing</a>
+<div class="cnt" style="--p:50%"><span><b>2</b> of 4</span><i></i></div>
+</div></div>
+</section>
+<section class="svc" data-shape="gem" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>3D experiences</h2>
+<p>Interactive 3D scenes and motion that make a brand unforgettable, added to any website. Drag, rotate, explore.</p>
+<div class="tags"><span>3D and WebGL</span><span>Scroll animation</span><span>Interactive scenes</span><span>Product in 3D</span></div>
+<a class="go" href="#work">See 3D work</a>
+<div class="cnt" style="--p:75%"><span><b>3</b> of 4</span><i></i></div>
+</div></div>
+</section>
+<section class="svc" data-shape="pad" data-label="Services">
+<div class="wrap"><div class="txt">
+<h2>Game development</h2>
+<p>Browser games people can play instantly on any device, with keyboard and gamepad. Worlds, characters and stories, built for the web.</p>
+<div class="tags"><span>Browser games</span><span>3D worlds</span><span>Keyboard and gamepad</span><span>Trailers</span></div>
+<a class="go" href="#games">See the game</a>
+<div class="cnt" style="--p:100%"><span><b>4</b> of 4</span><i></i></div>
+</div></div>
+</section>
+</div>
+
+<style>
+.work{padding:14vh 0 10vh;position:relative;z-index:2}
+.whd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.work h2,.games h2,.pricing h2,.proc h2,.cta h2{font-size:clamp(48px,7.4vw,110px);letter-spacing:-.06em}
+.nb{display:flex;gap:10px}
+.nb button{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.nb button:hover{background:rgba(242,242,240,.08)}
+.reel{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px max(5vw,16px) 20px;scrollbar-width:none;position:relative;z-index:2}
+.reel::-webkit-scrollbar{display:none}
+.reel article{flex:0 0 min(560px,84vw);scroll-snap-align:start}
+.reel .tc{font:500 13px Inter,sans-serif;color:var(--mute);margin-bottom:12px;font-variant-numeric:tabular-nums}
+.shot{border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line);transition:transform .4s}
+.reel article:hover .shot{transform:translateY(-6px)}
+.shot .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#161616;font-size:12px;color:#8a8a8a}
+.shot .bar s{width:9px;height:9px;border-radius:50%;background:#3a3a3a}
+.shot .bar em{margin-left:8px;font-style:normal;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.shot img,.shot video{display:block;width:100%;aspect-ratio:922/404;object-fit:cover;object-position:top}
+.reel h3{font-size:24px;letter-spacing:-.03em;margin-top:18px}
+.reel .meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mute);font-size:14px;margin-top:8px}
+.reel .meta a{color:var(--ink);font-weight:500}
+</style>
+<section class="work" id="work" data-shape="scatter" data-label="Work">
+<div class="wrap whd"><h2>Selected work</h2><div class="nb"><button id="wp" aria-label="Previous project">←</button><button id="wn" aria-label="Next project">→</button></div></div>
+<div class="reel" id="reel" tabindex="0" aria-label="Selected projects"></div>
+</section>
+
+<style>
+.games{padding:12vh 0;position:relative;z-index:2}
+.gm{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:40px}
+.gv{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000}
+.gv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.gv button{position:absolute;right:14px;bottom:14px;min-height:44px;padding:0 16px;border-radius:99px;border:0;background:rgba(0,0,0,.6);color:#fff;font:500 14px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}
+.gm h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(40px,4.6vw,64px);letter-spacing:.06em;color:#F3C46A}
+.gm .sub{letter-spacing:.32em;font-size:13px;color:#d9c48f;margin:8px 0 22px}
+.gm p{color:#bdbdb9;margin:0 0 18px}
+.gm ul{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:10px}
+.gm li{display:flex;gap:12px;align-items:baseline}
+.gm li::before{content:'';flex:none;width:7px;height:7px;border-radius:50%;background:var(--sun);transform:translateY(-2px)}
+@media(max-width:900px){.gm{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="games" id="games" data-shape="scatter" data-label="Games">
+<div class="wrap">
+<h2>Game <em class="s">development</em></h2>
+<div class="gm">
+<div class="gv"><video id="gvid" src="assets/aarti.mp4" poster="assets/aarti-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Trailer for Rishikesh: Ganga Aarti, a 3D browser game"></video><button type="button" id="gbtn">Pause</button></div>
+<div>
+<h3>RISHIKESH</h3>
+<p class="sub">GANGA AARTI</p>
+<p>A 3D browser game set at Triveni Ghat at sunset. Walk the ghat, start the aarti, lead it yourself or watch from a boat on the Ganga.</p>
+<ul><li>Plays in the browser, no download</li><li>Keyboard and gamepad controls</li><li>Day-to-night lighting and a free camera</li><li>Cinematic trailer included</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="pill w" href="https://aartigame.online" target="_blank" rel="noopener">Play aartigame.online ↗</a><a class="pill" href="https://wa.me/918109473168?text=Hi%20thewebsetu!%20I%27d%20like%20to%20talk%20about%20a%20game." target="_blank" rel="noopener">Build my game</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.pricing{padding:14vh 0;position:relative;z-index:2}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:44px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pr button{all:unset;box-sizing:border-box;cursor:pointer;padding:30px 26px;background:#050505;display:flex;flex-direction:column;gap:14px;transition:background .2s}
+.pr button:hover{background:#0c0c0c}
+.pr button:focus-visible{outline:2px solid var(--sun);outline-offset:-2px}
+.pr button[aria-pressed=true]{background:#121212;box-shadow:inset 0 3px 0 var(--sun)}
+.pr .k{font-size:13px;color:var(--mute)}
+.pr h3{font-size:26px;letter-spacing:-.03em}
+.pr .amt{font:500 clamp(34px,3.4vw,48px)/1 Inter,sans-serif;letter-spacing:-.04em}
+.pr .amt small{font-size:14px;color:var(--mute);letter-spacing:0}
+.pr p{margin:0;color:#bdbdb9}
+.pr ul{margin:0;padding-left:18px;color:#d6d6d2;font-size:15px}
+.ad{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;margin-top:18px;padding:24px 26px;border:1px solid var(--line);border-radius:18px}
+.ad h3{font-size:24px;letter-spacing:-.03em}
+.ad p{margin:6px 0 0;color:var(--mute)}
+.tg{display:flex;align-items:center;gap:12px;cursor:pointer;font-weight:500}
+.tg input{appearance:none;width:58px;height:32px;border-radius:99px;background:#2a2a2a;position:relative;cursor:pointer;margin:0}
+.tg input::after{content:'';position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .2s}
+.tg input:checked{background:var(--sun)}
+.tg input:checked::after{left:30px}
+.tot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:18px;padding:24px 26px;border-radius:18px;background:var(--ink);color:#000}
+.tot b{font:500 clamp(34px,4vw,54px)/1 Inter,sans-serif;letter-spacing:-.04em}
+.tot .pill{background:#000;color:#fff;border-color:#000}
+@media(max-width:900px){.pr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pricing" id="pricing" data-shape="gem" data-label="Pricing">
+<div class="wrap">
+<h2>Simple <em class="s">pricing</em></h2>
+<p style="color:#bdbdb9;max-width:56ch;font-size:18px;margin:22px 0 0">One-time prices. Pick a plan, add 3D if you want it, and send your estimate straight to us.</p>
+<div class="pr" id="pr"></div>
+<div class="ad"><div><h3>3D website experience</h3><p>Interactive 3D visuals and animations, added to any plan. + ₹5,000</p></div><label class="tg"><input type="checkbox" id="a3"> Add 3D</label></div>
+<div class="tot"><div><div style="font-weight:500;margin-bottom:6px">Your estimate</div><b id="tot"></b></div><a class="pill" id="pwa" href="https://wa.me/918109473168" target="_blank" rel="noopener">Send on WhatsApp</a></div>
+</div>
+</section>
+
+<style>
+.proc{padding:14vh 0;position:relative;z-index:2}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--line)}
+.st div{padding:30px 24px 10px 0;border-right:1px solid var(--line);margin-right:24px}
+.st div:last-child{border:0;margin:0}
+.st b{display:block;font:italic 400 76px/1 'Instrument Serif',Georgia,serif;margin-bottom:40px}
+.st div:last-child b{color:var(--sun)}
+.st h3{font-size:21px;letter-spacing:-.02em}
+.st p{color:var(--mute);margin:10px 0 0}
+@media(max-width:900px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}.st div:nth-child(2){border:0;margin:0}}
+@media(max-width:520px){.st{grid-template-columns:minmax(0,1fr)}.st div{border:0;margin:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="proc" id="process" data-shape="atom" data-label="Process">
+<div class="wrap">
+<h2>From first chat<br>to <em class="s">live</em></h2>
+<div class="st">
+<div><b>1</b><h3>Tell us about your business</h3><p>Message on WhatsApp or Instagram. A few details about your goals and the pages you need are enough to start.</p></div>
+<div><b>2</b><h3>See your design</h3><p>We design your homepage and key pages and share them with you before anything is built.</p></div>
+<div><b>3</b><h3>Shape it together</h3><p>We adjust the words, photos, colours and pages until it feels exactly like your brand.</p></div>
+<div><b>4</b><h3>Go live</h3><p>We build it, connect your domain and launch. One clear price, agreed up front.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.about{padding:12vh 0;position:relative;z-index:2}
+.ab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
+.abl{aspect-ratio:1;max-width:420px;width:100%;margin:0 auto;border:1px solid var(--line);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:10%;background:radial-gradient(circle at 50% 40%,rgba(245,158,11,.14),transparent 65%)}
+.abl svg{width:100%;height:auto;color:var(--ink)}
+.abl span{color:var(--mute);font-size:14px;letter-spacing:.02em}
+.ab h2{font-size:clamp(40px,5.4vw,76px);letter-spacing:-.05em}
+.ab p{color:#c9c9c5;font-size:18px;max-width:56ch}
+@media(max-width:900px){.ab{grid-template-columns:minmax(0,1fr)}.abl{max-width:300px}}
+</style>
+<section class="about" id="about" data-shape="sphere-s" data-label="About">
+<div class="wrap ab">
+<div class="abl"><svg class="wma" viewBox="0 0 1840 288" role="img" aria-label="thewebsetu logo"><use href="#wm"/></svg><span>Digital studio</span></div>
+<div>
+<h2>thewebsetu <em class="s">by Arnav Arora</em></h2>
+<p style="margin-top:24px">I'm Arnav, a founder and product builder. I started thewebsetu to be the bridge between great businesses and the people looking for them, wherever they are in the world.</p>
+<p>I build my own products too, from fintech platforms to 3D games, so every site is designed the way a founder thinks: clear, fast and focused on results.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="pill" href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="pill" href="https://www.instagram.com/thewebsetu" target="_blank" rel="noopener">Follow on Instagram ↗</a></div>
+</div>
+</div>
+</section>
+
+<style>
+.cta{padding:16vh 0 8vh;position:relative;z-index:2}
+.cta .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.bigwm{margin-top:12vh;color:#1c1c1c}
+.bigwm svg{display:block;width:100%;height:auto}
+.ft{border-top:1px solid var(--line);margin-top:4vh;padding:36px 0 120px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;font-size:15px}
+.ft h4{margin:0 0 14px;font-weight:400;color:var(--mute);font-size:14px}
+.ft a{display:block;text-decoration:none;margin-bottom:8px}
+.ft a:hover{color:var(--sun)}
+@media(max-width:760px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="cta" id="contact" data-shape="sphere" data-label="Contact">
+<div class="wrap">
+<h2>Let's make your<br>brand <em class="s">move<span class="dot"></span></em></h2>
+<div class="row"><a class="pill w" href="https://wa.me/918109473168?text=Hi%20thewebsetu!%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Start a project</a><a class="pill" href="https://wa.me/918109473168" target="_blank" rel="noopener">Message on WhatsApp</a><a class="pill" href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="bigwm"><svg class="" viewBox="0 0 1840 288" role="img" aria-label="thewebsetu"><use href="#wm"/></svg></div>
+<footer class="ft">
+<div><h4>Contact</h4><a href="https://wa.me/918109473168" target="_blank" rel="noopener">WhatsApp +91 81094 73168</a><a href="https://www.instagram.com/thewebsetu" target="_blank" rel="noopener">Instagram @thewebsetu</a></div>
+<div><h4>Pages</h4><a href="#services">Services</a><a href="#work">Work</a><a href="#games">Games</a><a href="#pricing">Pricing</a><a href="#about">About</a></div>
+<div><h4>Follow</h4><a href="https://www.instagram.com/thewebsetu" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/arnavarora-dev" target="_blank" rel="noopener">LinkedIn</a></div>
+<div style="text-align:right"><h4>© <span id="yr"></span> thewebsetu</h4><a href="#top">Back to top ↑</a></div>
+</footer>
+</div>
+</section>
+
+<style>
+.tl{position:fixed;left:0;right:0;bottom:0;z-index:45;height:56px;background:linear-gradient(transparent,rgba(0,0,0,.85) 45%);font-size:12px;color:#8a8a86;pointer-events:none}
+.tl .wrap{height:100%;display:flex;align-items:end;gap:20px;padding-bottom:12px}
+.tl .tcd{color:var(--ink);font-variant-numeric:tabular-nums;flex:none;width:84px}
+.tl .trk{position:relative;flex:1;height:30px;background:repeating-linear-gradient(90deg,#3a3a3a 0 1px,transparent 1px 12px) bottom/100% 6px no-repeat}
+.tl .trk a{position:absolute;top:0;padding-left:6px;border-left:1px solid #4a4a4a;text-decoration:none;pointer-events:auto;line-height:1;white-space:nowrap}
+.tl .trk a.on{color:var(--ink)}
+.tl .ph{position:absolute;bottom:0;width:9px;height:9px;margin-left:-4px;border-radius:50%;background:var(--sun);box-shadow:0 0 12px var(--sun)}
+.tl .cur{flex:none;color:var(--ink);width:70px;text-align:right}
+.fab{position:fixed;right:18px;bottom:70px;z-index:46;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.fab svg{width:30px;height:30px}
+@media(max-width:700px){.tl .trk a{display:none}}
+</style>
+<div class="tl" aria-hidden="true"><div class="wrap"><span class="tcd" id="tcd">00:00:00:00</span><div class="trk" id="trk"><span class="ph" id="ph"></span></div><span class="cur" id="cur">Intro</span></div></div>
+<a class="fab" href="https://wa.me/918109473168" target="_blank" rel="noopener" aria-label="Chat with thewebsetu on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.3 19.4L3 29l6.8-1.8A13 13 0 1 0 16 3Z" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M11.5 10.5c.4-.9 1.4-1 1.8-.2l1.2 2.4c.2.5 0 1-.3 1.3l-.7.7c.9 1.8 2.3 3.2 4.1 4.1l.7-.7c.4-.4.9-.5 1.3-.3l2.4 1.2c.8.4.7 1.4-.2 1.8-1.6.8-3.6.6-6-1-2.2-1.4-3.8-3.3-4.6-5.4-.6-1.5-.3-2.8.3-3.9Z" fill="#fff"/></svg></a>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WA='https://wa.me/918109473168?text=';
+const inr=n=>'₹'+n.toLocaleString('en-IN');
+$('yr').textContent=new Date().getFullYear();
+
+/* loader */
+const ld=$('ld');
+if(RM){ld.classList.add('out')}else{let n=0;const t0=performance.now();const tick=now=>{n=Math.min(100,Math.round((now-t0)/11));$('ldn').textContent=n;if(n<100)requestAnimationFrame(tick);else setTimeout(()=>ld.classList.add('out'),180)};requestAnimationFrame(tick)}
+
+/* header */
+const hdr=$('hdr');
+
+/* word reveal */
+const rv=$('rv');rv.innerHTML=rv.textContent.split(' ').map(w=>'<span>'+w+'</span>').join(' ');
+const words=[...rv.children];
+
+/* work */
+const WORK=[
+{n:'Rishikesh: Ganga Aarti',u:'aartigame.online',k:'Game',d:'3D browser game',v:'assets/aarti.mp4',p:'assets/aarti-poster.jpg'},
+{n:'Ecomind Studio',u:'interiors-2pcvo1v43-aroras1.vercel.app',k:'Website',d:'Sustainable architecture studio',i:'assets/ecomind-live.jpg'},
+{n:'Veltrix Creative Co.',u:'veltrixcreative.online',k:'Website + 3D',d:'Creative agency with a 3D services scene',i:'assets/veltrix.jpg'},
+{n:'Virasat – A Designer Studio',u:'virasatadesignerstudio.store',k:'Website',d:'Ethnic-wear label',i:'assets/virasat.jpg'},
+{n:'Arnav Arora',u:'arnavarora.online',k:'Portfolio',d:'Interactive founder portfolio',i:'assets/arnav.jpg'},
+{n:'ARORATHON Invest',u:'arorathon.online',k:'Platform',d:'Investment education platform',i:'assets/arorathon.jpg'},
+{n:'Avenquo Studio',u:'avenquo.online',k:'Website',d:'Editorial studio website',i:'assets/avenquo.jpg'}];
+const tc=i=>{const s=31+i*9;return '00:00:'+String(s%60).padStart(2,'0')+':00'};
+$('reel').innerHTML=WORK.map((w,i)=>'<article><div class="tc">'+tc(i)+'</div><a href="https://'+w.u+'" target="_blank" rel="noopener" style="text-decoration:none"><div class="shot"><div class="bar"><s></s><s></s><s></s><em>'+w.u+'</em></div>'+(w.v?'<video src="'+w.v+'" poster="'+w.p+'" muted loop playsinline autoplay preload="none" aria-label="'+w.n+' trailer"></video>':'<img src="'+w.i+'" alt="Homepage of '+w.n+'" loading="lazy">')+'</div><h3>'+w.n+'</h3></a><div class="meta"><span>'+w.k+'</span><span>'+w.d+'</span><a href="https://'+w.u+'" target="_blank" rel="noopener">Visit ↗</a></div></article>').join('');
+const reel=$('reel');const step=d=>reel.scrollBy({left:d*(reel.querySelector('article').offsetWidth+26),behavior:RM?'auto':'smooth'});
+$('wp').addEventListener('click',()=>step(-1));$('wn').addEventListener('click',()=>step(1));
+reel.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+/* game video */
+const gv=$('gvid'),gb=$('gbtn');
+gb.addEventListener('click',()=>{if(gv.paused){gv.play().catch(()=>{});gb.textContent='Pause'}else{gv.pause();gb.textContent='Play'}});
+if(RM){gv.removeAttribute('autoplay');gv.pause();gb.textContent='Play';document.querySelectorAll('.reel video').forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
+
+/* pricing */
+const PL=[
+{id:'s',k:'Starter',h:'3–4 page website',lo:6000,hi:6000,p:'For small businesses and new studios that need a clean online presence.',f:['Home, About, Services & Contact','Mobile-friendly design','Contact / WhatsApp button']},
+{id:'b',k:'Business',h:'10 page website',lo:10000,hi:10000,p:'For growing businesses that want to show more services, work and details.',f:['Up to 10 custom pages','Gallery / portfolio section','Mobile-friendly design']},
+{id:'p',k:'Product / service',h:'Product or service website',lo:10000,hi:15000,p:'Built to showcase products or services and turn visitors into customers.',f:['Product / service listings','Enquiry or booking flow','Price depends on scope']}];
+let pl='b';const mo=(a,b)=>a===b?inr(a):inr(a)+' – '+inr(b);
+const drawPr=()=>{
+$('pr').innerHTML=PL.map(x=>'<button type="button" data-p="'+x.id+'" aria-pressed="'+(pl===x.id)+'"><span class="k">'+x.k+'</span><h3>'+x.h+'</h3><span class="amt">'+mo(x.lo,x.hi)+' <small>one-time</small></span><p>'+x.p+'</p><ul>'+x.f.map(f=>'<li>'+f+'</li>').join('')+'</ul></button>').join('');
+const x=PL.find(q=>q.id===pl),a=$('a3').checked?5000:0,t=mo(x.lo+a,x.hi+a);$('tot').textContent=t;
+$('pwa').href=WA+encodeURIComponent('Hi thewebsetu! I\'m interested in the '+x.k+' plan ('+x.h+')'+(a?' with the 3D experience add-on':'')+'. Estimate: '+t+'.');
+};
+$('pr').addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(b){pl=b.dataset.p;drawPr()}});
+$('a3').addEventListener('change',drawPr);drawPr();
+
+/* timeline */
+const secs=[...document.querySelectorAll('[data-label]')];
+const marks=[];let last='';
+secs.forEach(s=>{if(s.dataset.label!==last){marks.push({l:s.dataset.label,el:s});last=s.dataset.label}});
+const trk=$('trk');
+const placeMarks=()=>{const H=document.documentElement.scrollHeight-innerHeight;trk.querySelectorAll('a').forEach(a=>a.remove());marks.forEach(m=>{const a=document.createElement('a');a.href='#'+(m.el.id||m.el.parentElement.id||'top');a.textContent=m.l;a.style.left=Math.min(96,Math.max(0,(m.el.offsetTop/H)*100))+'%';a.tabIndex=-1;m.a=a;trk.appendChild(a)})};
+
+/* particles */
+const cv=$('fx'),cx=cv.getContext('2d');const N=innerWidth<700?1400:2600;
+const R=()=>Math.random()*2-1;
+const surf=(w,h,fn)=>{const out=[];for(let i=0;i<w;i++)out.push(fn(Math.random(),Math.random()));return out};
+const S={
+sphere:i=>{const y=1-(i/(N-1))*2,r=Math.sqrt(1-y*y),t=i*2.39996;return[Math.cos(t)*r,y,Math.sin(t)*r]},
+laptop:i=>{const u=Math.random(),v=Math.random();if(i%2){const a=-1.05;return[(u*2-1)*1.15,v*1.25*Math.cos(.25)-0.05,-(v*1.25*Math.sin(.25))-0.55]}return[(u*2-1)*1.15,-0.05,(v*1.1)-0.55]},
+bag:i=>{if(i%7===0){const t=Math.random()*Math.PI;return[Math.cos(t)*.38,0.62+Math.sin(t)*.42,0]}const f=i%3,u=Math.random()*2-1,v=Math.random()*2-1;if(f===0)return[u*.75,v*.75-0.1,(i%2?1:-1)*.32];if(f===1)return[(i%2?1:-1)*.75,v*.75-0.1,u*.32];return[u*.75,(i%2?.65:-.85),v*.32]},
+gem:i=>{const top=i%3!==0;const t=Math.random()*Math.PI*2,k=Math.floor(t/(Math.PI/4));const a0=k*Math.PI/4,a1=a0+Math.PI/4,f=(t-a0)/(Math.PI/4);const ex=Math.cos(a0)*(1-f)+Math.cos(a1)*f,ez=Math.sin(a0)*(1-f)+Math.sin(a1)*f;if(top){const h=Math.random();const r=1-h*.45;return[ex*r,0.15+h*.45,ez*r]}const h=Math.random();return[ex*(1-h),0.15-h*1.25,ez*(1-h)]},
+pad:i=>{let x,y;for(;;){x=Math.random()*2.4-1.2;y=Math.random()*1.3-.65;const inR=Math.abs(x)<.8&&Math.abs(y)<.42,inL=(x+.8)**2+(y+.05)**2<.26,inRt=(x-.8)**2+(y+.05)**2<.26;if(inR||inL||inRt)break}let z=(i%2?.14:-.14);const dp=(Math.abs(x+.72)<.06&&Math.abs(y-.04)<.2)||(Math.abs(y-.04)<.06&&Math.abs(x+.72)<.2);const bt=[[.62,.04],[.86,.04],[.74,.16],[.74,-.08]].some(b=>(x-b[0])**2+(y-b[1])**2<.004);if(dp||bt)z=.24;return[x,-y,z]},
+atom:i=>{if(i%5===0){const p=S.sphere(i);return[p[0]*.2,p[1]*.2,p[2]*.2]}const k=i%3,t=Math.random()*Math.PI*2;let x=Math.cos(t)*1.15,y=Math.sin(t)*.38,z=0;const a=k*Math.PI/3;return[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a),(Math.random()-.5)*.05]},
+scatter:i=>{const p=S.sphere(i);const r=1.6+Math.random()*1.2;return[p[0]*r,p[1]*r,p[2]*r]}};
+S['sphere-s']=i=>{const p=S.sphere(i);return[p[0]*.62+.55,p[1]*.62,p[2]*.62]};
+const shapes={};Object.keys(S).forEach(k=>{shapes[k]=Array.from({length:N},(_,i)=>S[k](i))});
+const pts=shapes.sphere.map(p=>[p[0]*3*R(),p[1]*3,p[2]*3]);
+const col=Array.from({length:N},(_,i)=>i%4===0?'245,158,11':(i%9===0?'255,120,60':'242,242,240'));
+const jit=Array.from({length:N},()=>[R()*.012,R()*.012,R()*.012]);
+let target='sphere',rot=0,mx=0,my=0,W=0,Hh=0,dpr=1;
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;Hh=cv.clientHeight;cv.width=W*dpr;cv.height=Hh*dpr};
+const ro=new ResizeObserver(()=>{size();placeMarks()});ro.observe(document.body);size();
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const draw=()=>{
+cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,Hh);
+const tg=shapes[target]||shapes.sphere;const sc=Math.min(W,Hh)*.34;const ox=W*.5,oy=Hh*.48;
+rot+=RM?0:.0035;const ry=rot+mx*.6,rx=-.18+my*.35;const cy=Math.cos(ry),sy=Math.sin(ry),cxr=Math.cos(rx),sxr=Math.sin(rx);
+const ease=RM?1:.055;
+for(let i=0;i<N;i++){const p=pts[i],t=tg[i];p[0]+=(t[0]+jit[i][0]-p[0])*ease;p[1]+=(t[1]+jit[i][1]-p[1])*ease;p[2]+=(t[2]+jit[i][2]-p[2])*ease;
+let x=p[0]*cy-p[2]*sy,z=p[0]*sy+p[2]*cy,y=p[1]*cxr-z*sxr;z=p[1]*sxr+z*cxr;
+const f=3.2/(3.2+z),X=ox+x*sc*f,Y=oy-y*sc*f;const a=Math.max(.12,Math.min(1,.75-z*.35));const s=Math.max(.8,1.9*f);
+cx.fillStyle='rgba('+col[i]+','+a.toFixed(2)+')';cx.fillRect(X,Y,s,s)}
+};
+let raf=0;const loop=()=>{draw();raf=requestAnimationFrame(loop)};
+if(RM){draw()}else loop();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(raf);else if(!RM)loop()});
+
+/* scroll */
+const onScroll=()=>{
+const y=scrollY,H=document.documentElement.scrollHeight-innerHeight,p=H>0?y/H:0;
+hdr.classList.toggle('solid',y>40);
+const tot=46*30,f=Math.round(p*tot),s=Math.floor(f/30),fr=f%30;$('tcd').textContent='00:00:'+String(s).padStart(2,'0')+':'+String(fr).padStart(2,'0');
+$('ph').style.left=(p*100)+'%';
+let cur=secs[0];const mid=innerHeight*.5;for(const s of secs){const r=s.getBoundingClientRect();if(r.top<=mid&&r.bottom>mid){cur=s;break}}
+if(cur){if(cur.dataset.shape&&target!==cur.dataset.shape){target=cur.dataset.shape;if(RM)draw()}$('cur').textContent=cur.dataset.label;marks.forEach(m=>m.a&&m.a.classList.toggle('on',m.l===cur.dataset.label))}
+const r=rv.getBoundingClientRect(),q=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));const n=Math.round(q*words.length);
+words.forEach((w,i)=>w.style.opacity=i<n?1:.15);
+};
+addEventListener('scroll',onScroll,{passive:true});placeMarks();onScroll();
+}
+</script>
+</body>
+</html>
